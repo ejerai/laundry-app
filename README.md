@@ -1,6 +1,6 @@
 # Alle Laundry Palapa
 
-Aplikasi web manajemen laundry berbasis PHP dan MySQL, tanpa framework. Dibuat untuk berjalan di lingkungan lokal menggunakan XAMPP.
+Aplikasi web manajemen laundry berbasis PHP dan MySQL, tanpa framework. Dibuat untuk berjalan di lingkungan lokal menggunakan XAMPP atau yang ingin mencoba lebih dalam bisa juga test menggunakan database gratis dari Supabase.
 
 ---
 
