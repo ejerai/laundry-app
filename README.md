@@ -1,6 +1,6 @@
 # Laundry management with reward point
 
-Aplikasi web manajemen laundry berbasis PHP dan MySQL, tanpa framework. Dibuat untuk berjalan di lingkungan lokal menggunakan XAMPP atau yang ingin mencoba lebih dalam bisa juga test menggunakan database gratis dari Supabase.
+Aplikasi web manajemen laundry berbasis PHP dan MySQL, tanpa framework. Dibuat untuk berjalan di lingkungan lokal menggunakan laragon/XAMPP atau yang ingin mencoba lebih dalam bisa juga test menggunakan database gratis dari Supabase.
 
 ### Database
 
@@ -10,7 +10,7 @@ Buka file `config/db.php` dan sesuaikan jika XAMPP kamu menggunakan pengaturan y
 const DB_HOST = '127.0.0.1';
 const DB_NAME = 'alle_laundry';
 const DB_USER = 'root';
-const DB_PASS = '';        // XAMPP default: password kosong
+const DB_PASS = '';        
 ```
 
 Untuk instalasi XAMPP standar, pengaturan ini tidak perlu diubah.
