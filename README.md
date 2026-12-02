@@ -4,7 +4,7 @@ Aplikasi web manajemen laundry berbasis PHP dan MySQL, tanpa framework. Dibuat u
 
 ### Database
 
-Buka file `config/db.php` dan sesuaikan jika XAMPP kamu menggunakan pengaturan yang berbeda:
+Buka file `config/db.php` dan sesuaikan jika Laragon/XAMPP kamu menggunakan pengaturan yang berbeda:
 
 ```php
 const DB_HOST = '127.0.0.1';
@@ -103,5 +103,3 @@ Daftar voucher dan harga poinnya dapat diubah oleh admin melalui database.
 | Chart.js | Grafik transaksi di dashboard admin |
 | Lucide Icons | Ikon antarmuka (dimuat dari CDN) |
 | Midtrans Snap | Payment gateway untuk pembayaran online |
-
-Aplikasi ini tidak menggunakan framework PHP (seperti Laravel atau CodeIgniter) sehingga cocok dipelajari oleh pemula yang ingin memahami cara kerja PHP secara langsung.
